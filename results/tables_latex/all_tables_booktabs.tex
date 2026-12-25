@@ -1,0 +1,144 @@
+% === Table 1C: Literature Synthesis ===
+\begin{tabular}{lllllrl}
+\toprule
+Study & Journal & DOI & Process & Design & N Runs & Mass Inputs \\
+\midrule
+Di et al. (2024) & Micromachines 15(5):615 & 10.3390/mi15050615 & CMT-WAAM (Fronius CMT 4000) & Full Parametric Matrix & 85 & Complete \\
+Chaudhari et al. (2022) & Metals 12(7):1232 & 10.3390/met12071232 & GMAW-WAAM (Kemppi Pro MIG-530) & Box-Behnken (BBD) & 15 & Complete (synergic I) \\
+Vaghasia et al. (2025) & Eng. Proc. 114(1):13 & 10.3390/engproc2025114013 & GMAW-WAAM & Taguchi L9 OA & 9 & Reduced (WFS, I omitted) \\
+\bottomrule
+\end{tabular}
+
+
+% === Table 3A: Mesh & Ablation ===
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Case & h (mm) & Total Cells & Contact Angle (deg) & eta & CFD BW (mm) & BW Err (%) & CFD BH (mm) & BH Err (%) & Penetration (mm) \\
+\midrule
+U0: Medium Uncal (h=0.50mm) & 0.50 & 12936 & 90.00 & 0.70 & 8.20 & 7.33 & 2.63 & 17.18 & 0.30 \\
+G3: Coarse Calib (h=0.65mm) & 0.65 & 5984 & 122.00 & 0.62 & 7.80 & 2.09 & 3.14 & 1.33 & 0.00 \\
+G2: Medium Calib (h=0.50mm) & 0.50 & 12936 & 122.00 & 0.62 & 7.60 & 0.52 & 3.16 & 0.70 & 0.40 \\
+G1: Fine Calib   (h=0.38mm) & 0.38 & 29232 & 122.00 & 0.62 & 7.60 & 0.52 & 2.90 & 8.94 & 0.27 \\
+\bottomrule
+\end{tabular}
+
+
+% === Table 3B: Fixed-Physics GCI ===
+\begin{tabular}{lrrrrrlrrrrr}
+\toprule
+Quantity & f3 (0.65mm) & f2 (0.50mm) & f1 (0.38mm) & r32 & r21 & Mode & p_used & f_ext21 & GCI_32 (%) & GCI_21 (%) & Asymp Ratio \\
+\midrule
+Bead Width (BW) & 7.800 & 7.600 & 7.600 & 1.300 & 1.316 & Converged (zero diff) & 2.000 & 7.600 & 4.770 & 0.000 & NaN \\
+Bead Height (BH) & 3.138 & 3.158 & 2.896 & 1.300 & 1.316 & Oscillatory (|e21/e32|=12.97) & 2.000 & 2.537 & 1.160 & 15.480 & 0.043 \\
+\bottomrule
+\end{tabular}
+
+
+% === Table 4: 3D CFD Blind vs Calibrated ===
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Case & Protocol & Eff HI (J/mm) & Exp BW (mm) & CFD BW (mm) & BW Err (%) & Exp BH (mm) & CFD BH (mm) & BH Err (%) & Mean Err (%) \\
+\midrule
+C1 (Low HI, Fine Bead) & Blind Fixed-C2 & 136.20 & 5.74 & 4.67 & 18.70 & 1.94 & 1.79 & 7.48 & 13.09 \\
+C1 (Low HI, Fine Bead) & Regime-Calibrated & 171.30 & 5.74 & 5.17 & 9.99 & 1.94 & 1.77 & 8.96 & 9.47 \\
+C2 (Optimal HI, Balanced) & Calibration Anchor (C2) & 279.50 & 7.64 & 7.60 & 0.52 & 3.18 & 3.16 & 0.70 & 0.61 \\
+C2 (Optimal HI, Balanced) & Regime-Calibrated & 279.50 & 7.64 & 7.60 & 0.52 & 3.18 & 3.16 & 0.70 & 0.61 \\
+C3 (High Speed, High Power) & Blind Fixed-C2 & 263.70 & 6.73 & 8.79 & 30.60 & 2.44 & 2.66 & 8.90 & 19.75 \\
+C3 (High Speed, High Power) & Regime-Calibrated & 212.60 & 6.73 & 7.14 & 6.18 & 2.44 & 2.67 & 9.43 & 7.81 \\
+C4 (High HI, Heavy Deposit) & Blind Fixed-C2 & 353.40 & 9.22 & 9.00 & 2.39 & 3.19 & 3.31 & 3.86 & 3.12 \\
+C4 (High HI, Heavy Deposit) & Regime-Calibrated & 342.00 & 9.22 & 9.00 & 2.39 & 3.19 & 3.26 & 2.34 & 2.36 \\
+\bottomrule
+\end{tabular}
+
+
+% === Table 5D: Analytical BeadModel CV ===
+\begin{tabular}{llllrrrrrr}
+\toprule
+Dataset & Target & Model & Eval & R2 & MAE & MSE & RMSE & MAPE (%) & Max Err (%) \\
+\midrule
+Di et al. (2024) [N=85] & BW & OpenWAAM Default (AR=3.50) & Full & 0.3220 & 0.8636 & 1.0838 & 1.0411 & 11.3043 & 30.9572 \\
+Di et al. (2024) [N=85] & BW & Constant-AR BeadModel (AR=2.64) & Full & 0.8258 & 0.4476 & 0.2785 & 0.5277 & 6.0353 & 16.9733 \\
+Di et al. (2024) [N=85] & BW & Mass-Conserving Wetting (phi_A=1) & Full & 0.8426 & 0.4500 & 0.2516 & 0.5016 & 6.2121 & 17.9255 \\
+Di et al. (2024) [N=85] & BW & Calibrated Mass-Conserving (AR, phi_A) & Full & 0.8960 & 0.3164 & 0.1663 & 0.4078 & 4.0999 & 9.9692 \\
+Di et al. (2024) [N=85] & BW & Calibrated Mass-Conserving (AR, phi_A) & 5-Fold & 0.8766 & 0.3408 & 0.1972 & 0.4441 & 4.3944 & 11.2527 \\
+Di et al. (2024) [N=85] & BW & Calibrated Mass-Conserving (AR, phi_A) & LOOCV & 0.8823 & 0.3351 & 0.1882 & 0.4338 & 4.3427 & 11.5878 \\
+Di et al. (2024) [N=85] & BH & OpenWAAM Default (AR=3.50) & Full & -0.0172 & 0.4794 & 0.2847 & 0.5336 & 16.5240 & 33.2358 \\
+Di et al. (2024) [N=85] & BH & Constant-AR BeadModel (AR=2.64) & Full & 0.7370 & 0.2174 & 0.0736 & 0.2713 & 7.5636 & 23.0957 \\
+Di et al. (2024) [N=85] & BH & Mass-Conserving Wetting (phi_A=1) & Full & 0.7792 & 0.1916 & 0.0618 & 0.2486 & 6.7469 & 22.0939 \\
+Di et al. (2024) [N=85] & BH & Calibrated Mass-Conserving (AR, phi_A) & Full & 0.8510 & 0.1663 & 0.0417 & 0.2042 & 5.9851 & 17.2461 \\
+Di et al. (2024) [N=85] & BH & Calibrated Mass-Conserving (AR, phi_A) & 5-Fold & 0.8356 & 0.1721 & 0.0460 & 0.2145 & 6.2028 & 18.9844 \\
+Di et al. (2024) [N=85] & BH & Calibrated Mass-Conserving (AR, phi_A) & LOOCV & 0.8368 & 0.1742 & 0.0457 & 0.2137 & 6.2740 & 18.4567 \\
+Chaudhari et al. (2022) [N=15] & BW & OpenWAAM Default (AR=3.50) & Full & -22.2390 & 6.0522 & 37.2757 & 6.1054 & 78.8276 & 106.9650 \\
+Chaudhari et al. (2022) [N=15] & BW & Calibrated Mass-Conserving (AR, phi_A) & Full & 0.8815 & 0.3780 & 0.1901 & 0.4360 & 4.9091 & 10.8269 \\
+Chaudhari et al. (2022) [N=15] & BW & Calibrated Mass-Conserving (AR, phi_A) & LOOCV & 0.7699 & 0.5187 & 0.3691 & 0.6076 & 6.7355 & 16.0644 \\
+Chaudhari et al. (2022) [N=15] & BH & OpenWAAM Default (AR=3.50) & Full & -0.7458 & 0.8698 & 0.9565 & 0.9780 & 17.0328 & 28.1923 \\
+Chaudhari et al. (2022) [N=15] & BH & Calibrated Mass-Conserving (AR, phi_A) & Full & 0.9182 & 0.1786 & 0.0448 & 0.2118 & 3.7461 & 8.1168 \\
+Chaudhari et al. (2022) [N=15] & BH & Calibrated Mass-Conserving (AR, phi_A) & LOOCV & 0.8585 & 0.2372 & 0.0775 & 0.2785 & 4.9627 & 11.4545 \\
+Unified Mass-Conserving [N=100] & BW & Unified (AR, phi_A + Regime) & Full & 0.8535 & 0.3781 & 0.2381 & 0.4879 & 4.9459 & 17.6668 \\
+Unified Mass-Conserving [N=100] & BW & Unified (AR, phi_A + Regime) & 5-Fold & 0.8305 & 0.4052 & 0.2754 & 0.5248 & 5.2851 & 19.0258 \\
+Unified Mass-Conserving [N=100] & BW & Unified (AR, phi_A + Regime) & LOOCV & 0.8328 & 0.4018 & 0.2716 & 0.5212 & 5.2576 & 19.2673 \\
+Unified Mass-Conserving [N=100] & BH & Unified (AR, phi_A + Regime) & Full & 0.9120 & 0.2033 & 0.0732 & 0.2706 & 6.3411 & 18.7867 \\
+Unified Mass-Conserving [N=100] & BH & Unified (AR, phi_A + Regime) & 5-Fold & 0.9070 & 0.2104 & 0.0774 & 0.2783 & 6.6018 & 20.6448 \\
+Unified Mass-Conserving [N=100] & BH & Unified (AR, phi_A + Regime) & LOOCV & 0.9005 & 0.2147 & 0.0828 & 0.2878 & 6.6753 & 20.0538 \\
+Vaghasia et al. (2025) [N=9]* & BW & Taguchi Power-Law (V, GMR, TS) & Full & 0.9920 & 0.0891 & 0.0088 & 0.0939 & 1.1463 & 1.9902 \\
+Vaghasia et al. (2025) [N=9]* & BW & Taguchi Power-Law (V, GMR, TS) & LOOCV & 0.9715 & 0.1678 & 0.0316 & 0.1778 & 2.1697 & 4.6694 \\
+Vaghasia et al. (2025) [N=9]* & BH & Taguchi Power-Law (V, GMR, TS) & Full & 0.9441 & 0.1550 & 0.0349 & 0.1868 & 3.4243 & 6.6081 \\
+Vaghasia et al. (2025) [N=9]* & BH & Taguchi Power-Law (V, GMR, TS) & LOOCV & 0.8538 & 0.2616 & 0.0913 & 0.3021 & 5.8169 & 9.8675 \\
+\bottomrule
+\end{tabular}
+
+
+% === Table 6A: Multi-Part Summary ===
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Part & Layers & Build Time (s) & Mass (g) & Peak T (K) & Max Interpass (K) & Max Disp (mm) & Defect Score & Cost (GBP) \\
+\midrule
+P1: Thin Wall & 5 & 120.20 & 55.60 & 2521.10 & 797.80 & 0.32 & 0.05 & 32.26 \\
+P2: Cylinder & 4 & 146.50 & 92.60 & 2648.00 & 634.20 & 0.20 & 0.02 & 33.09 \\
+P3: Solid Block & 4 & 139.10 & 88.00 & 2541.60 & 867.30 & 0.33 & 0.10 & 32.93 \\
+P4: Bell Nozzle & 5 & 157.00 & 91.70 & 2536.30 & 960.30 & 0.26 & 0.20 & 33.21 \\
+P5: Impeller & 4 & 414.20 & 253.40 & 2577.20 & 961.40 & 0.36 & 0.01 & 38.76 \\
+\bottomrule
+\end{tabular}
+
+
+% === Table 6B: Defect Risk Indicators ===
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Part & LoF Frac (%) & LoF Mean & Vapor Frac (%) & Melt Res Frac (%) & Melt Res Mean & Slow Cool Frac (%) & Slow Cool Mean & Time Crit Frac (%) & Composite Score \\
+\midrule
+P1: Thin Wall & 2.79 & 0.04 & 0.00 & 0.00 & 0.00 & 1.84 & 0.04 & 0.00 & 0.05 \\
+P2: Cylinder & 1.01 & 0.02 & 0.00 & 0.00 & 0.00 & 0.94 & 0.01 & 0.00 & 0.02 \\
+P3: Solid Block & 3.11 & 0.04 & 0.00 & 0.00 & 0.00 & 7.23 & 0.09 & 0.00 & 0.10 \\
+P4: Bell Nozzle & 3.34 & 0.04 & 0.00 & 0.00 & 0.00 & 16.41 & 0.18 & 0.00 & 0.20 \\
+P5: Impeller & 0.45 & 0.01 & 0.00 & 0.00 & 0.00 & 0.39 & 0.01 & 0.00 & 0.01 \\
+\bottomrule
+\end{tabular}
+
+
+% === Table 6C: Cost Breakdown ===
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Part & Mass (g) & Wire (GBP) & Gas (GBP) & Electricity (GBP) & Machine (GBP) & Labour (GBP) & Setup (GBP) & Total (GBP) & Unit Cost (GBP/kg) \\
+\midrule
+P1: Thin Wall & 55.60 & 0.68 & 0.06 & 0.01 & 1.00 & 0.50 & 30.00 & 32.26 & 580.60 \\
+P2: Cylinder & 92.60 & 1.13 & 0.11 & 0.02 & 1.22 & 0.61 & 30.00 & 33.09 & 357.30 \\
+P3: Solid Block & 88.00 & 1.08 & 0.10 & 0.02 & 1.16 & 0.58 & 30.00 & 32.93 & 374.40 \\
+P4: Bell Nozzle & 91.70 & 1.12 & 0.11 & 0.02 & 1.31 & 0.65 & 30.00 & 33.21 & 362.00 \\
+P5: Impeller & 253.40 & 3.10 & 0.42 & 0.06 & 3.45 & 1.73 & 30.00 & 38.76 & 153.00 \\
+\bottomrule
+\end{tabular}
+
+
+% === Table 7: Unknown Cases U1-U3 ===
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Case & WFS (m/min) & TS (mm/s) & I (A) & V (V) & Mapped eta & Mapped ca (deg) & 3D CFD BW (mm) & BeadModel BW (mm) & 3D CFD BH (mm) & BeadModel BH (mm) & CFD Pen (mm) \\
+\midrule
+U1 (Precision Thin-Wall, Low HI) & 4.20 & 9.50 & 148.00 & 17.20 & 0.70 & 109.20 & 5.83 & 6.11 & 2.44 & 2.33 & 0.00 \\
+U2 (Balanced Structural, Mid HI) & 6.50 & 9.00 & 198.00 & 20.40 & 0.63 & 112.70 & 8.00 & 7.57 & 2.86 & 2.80 & 0.50 \\
+U3 (Heavy Deposition, High HI) & 7.20 & 7.50 & 215.00 & 20.50 & 0.62 & 118.20 & 8.60 & 8.49 & 3.29 & 3.17 & 0.50 \\
+\bottomrule
+\end{tabular}
+
+

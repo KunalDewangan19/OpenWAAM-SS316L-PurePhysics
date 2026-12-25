@@ -1,0 +1,4 @@
+Study,Journal,DOI,Process,Shielding Gas,Design,N Runs,Inputs,Outputs,Mass Inputs
+Di et al. (2024),Micromachines 15(5):615,10.3390/mi15050615,CMT-WAAM (Fronius CMT 4000),80% Ar / 20% CO2 (20 L/min),Full Parametric Matrix,85,"WFS, TS, I, V","BW, BH (mean & SD)",Complete
+Chaudhari et al. (2022),Metals 12(7):1232,10.3390/met12071232,GMAW-WAAM (Kemppi Pro MIG-530),98% Ar / 2% O2 (15 L/min),Box-Behnken (BBD),15,"WFS, TS, V","BW, BH",Complete (synergic I)
+Vaghasia et al. (2025),Eng. Proc. 114(1):13,10.3390/engproc2025114013,GMAW-WAAM,95-99% Ar / 1-5% CO2 (GMR),Taguchi L9 OA,9,"V, GMR (%CO2), TS","BW, BH","Reduced (WFS, I omitted)"

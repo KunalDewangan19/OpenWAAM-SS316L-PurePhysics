@@ -1,0 +1,1603 @@
+{
+  "material": "SS316L (exclusively)",
+  "total_runs": 109,
+  "dataset_statistics": [
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "WFS (m/min)",
+      "Mean": 5.658,
+      "SD": 1.715,
+      "Min": 3.0,
+      "Q25": 4.0,
+      "Median": 5.0,
+      "Q75": 7.0,
+      "Max": 8.3,
+      "Skew": 0.174,
+      "Corr BW": 0.497,
+      "Corr BH": 0.171
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "TS (mm/s)",
+      "Mean": 8.341,
+      "SD": 2.881,
+      "Min": 3.0,
+      "Q25": 6.0,
+      "Median": 8.0,
+      "Q75": 10.0,
+      "Max": 14.0,
+      "Skew": 0.393,
+      "Corr BW": -0.581,
+      "Corr BH": -0.766
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "Current (A)",
+      "Mean": 182.506,
+      "SD": 36.093,
+      "Min": 121.0,
+      "Q25": 155.0,
+      "Median": 171.0,
+      "Q75": 214.0,
+      "Max": 247.0,
+      "Skew": 0.254,
+      "Corr BW": 0.504,
+      "Corr BH": 0.204
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "Voltage (V)",
+      "Mean": 18.888,
+      "SD": 2.513,
+      "Min": 14.4,
+      "Q25": 17.6,
+      "Median": 19.0,
+      "Q75": 19.7,
+      "Max": 24.5,
+      "Skew": 0.385,
+      "Corr BW": 0.241,
+      "Corr BH": 0.001
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "Heat Input (J/mm)",
+      "Mean": 320.413,
+      "SD": 118.703,
+      "Min": 125.4,
+      "Q25": 234.9,
+      "Median": 309.12,
+      "Q75": 379.05,
+      "Max": 696.08,
+      "Skew": 0.822,
+      "Corr BW": 0.894,
+      "Corr BH": 0.865
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "OpenWAAM Bead Area (mm2)",
+      "Mean": 13.692,
+      "SD": 5.311,
+      "Min": 5.278,
+      "Q25": 10.556,
+      "Median": 12.931,
+      "Q75": 16.42,
+      "Max": 27.709,
+      "Skew": 0.809,
+      "Corr BW": 0.934,
+      "Corr BH": 0.879
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "Exp BW (mm)",
+      "Mean": 7.469,
+      "SD": 1.272,
+      "Min": 5.05,
+      "Q25": 6.573,
+      "Median": 7.35,
+      "Q75": 8.195,
+      "Max": 11.123,
+      "Skew": 0.513,
+      "Corr BW": 1.0,
+      "Corr BH": 0.824
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "Exp BH (mm)",
+      "Mean": 2.856,
+      "SD": 0.532,
+      "Min": 1.667,
+      "Q25": 2.487,
+      "Median": 2.87,
+      "Q75": 3.18,
+      "Max": 4.28,
+      "Skew": 0.153,
+      "Corr BW": 0.824,
+      "Corr BH": 1.0
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "Area Recovery phi_A",
+      "Mean": 1.091,
+      "SD": 0.132,
+      "Min": 0.87,
+      "Q25": 0.999,
+      "Median": 1.072,
+      "Q75": 1.193,
+      "Max": 1.431,
+      "Skew": 0.557,
+      "Corr BW": -0.338,
+      "Corr BH": -0.137
+    },
+    {
+      "Cohort": "Di et al. (2024) [N=85]",
+      "Variable": "Exp Aspect Ratio (W/H)",
+      "Mean": 2.638,
+      "SD": 0.262,
+      "Min": 2.147,
+      "Q25": 2.441,
+      "Median": 2.624,
+      "Q75": 2.838,
+      "Max": 3.333,
+      "Skew": 0.329,
+      "Corr BW": 0.108,
+      "Corr BH": -0.463
+    },
+    {
+      "Cohort": "Chaudhari et al. (2022) [N=15]",
+      "Variable": "WFS (m/min)",
+      "Mean": 5.0,
+      "SD": 0.756,
+      "Min": 4.0,
+      "Q25": 4.5,
+      "Median": 5.0,
+      "Q75": 5.5,
+      "Max": 6.0,
+      "Skew": 0.0,
+      "Corr BW": 0.853,
+      "Corr BH": 0.915
+    },
+    {
+      "Cohort": "Chaudhari et al. (2022) [N=15]",
+      "Variable": "TS (mm/s)",
+      "Mean": 2.5,
+      "SD": 0.315,
+      "Min": 2.083,
+      "Q25": 2.292,
+      "Median": 2.5,
+      "Q75": 2.708,
+      "Max": 2.917,
+      "Skew": 0.0,
+      "Corr BW": -0.255,
+      "Corr BH": -0.265
+    },
+    {
+      "Cohort": "Chaudhari et al. (2022) [N=15]",
+      "Variable": "Voltage (V)",
+      "Mean": 20.0,
+      "SD": 0.756,
+      "Min": 19.0,
+      "Q25": 19.5,
+      "Median": 20.0,
+      "Q75": 20.5,
+      "Max": 21.0,
+      "Skew": 0.0,
+      "Corr BW": 0.324,
+      "Corr BH": 0.117
+    },
+    {
+      "Cohort": "Chaudhari et al. (2022) [N=15]",
+      "Variable": "OpenWAAM Bead Area (mm2)",
+      "Mean": 37.508,
+      "SD": 7.469,
+      "Min": 25.334,
+      "Q25": 31.667,
+      "Median": 36.945,
+      "Q75": 44.334,
+      "Max": 53.201,
+      "Skew": 0.38,
+      "Corr BW": 0.81,
+      "Corr BH": 0.869
+    },
+    {
+      "Cohort": "Chaudhari et al. (2022) [N=15]",
+      "Variable": "Exp BW (mm)",
+      "Mean": 7.916,
+      "SD": 1.311,
+      "Min": 5.9,
+      "Q25": 7.135,
+      "Median": 7.53,
+      "Q75": 8.925,
+      "Max": 9.97,
+      "Skew": 0.076,
+      "Corr BW": 1.0,
+      "Corr BH": 0.968
+    },
+    {
+      "Cohort": "Chaudhari et al. (2022) [N=15]",
+      "Variable": "Exp BH (mm)",
+      "Mean": 4.861,
+      "SD": 0.766,
+      "Min": 3.63,
+      "Q25": 4.25,
+      "Median": 4.61,
+      "Q75": 5.46,
+      "Max": 6.05,
+      "Skew": 0.137,
+      "Corr BW": 0.968,
+      "Corr BH": 1.0
+    },
+    {
+      "Cohort": "Chaudhari et al. (2022) [N=15]",
+      "Variable": "Area Recovery phi_A",
+      "Mean": 0.691,
+      "SD": 0.134,
+      "Min": 0.548,
+      "Q25": 0.583,
+      "Median": 0.66,
+      "Q75": 0.779,
+      "Max": 0.936,
+      "Skew": 0.776,
+      "Corr BW": 0.832,
+      "Corr BH": 0.764
+    },
+    {
+      "Cohort": "Chaudhari et al. (2022) [N=15]",
+      "Variable": "Exp Aspect Ratio (W/H)",
+      "Mean": 1.628,
+      "SD": 0.073,
+      "Min": 1.459,
+      "Q25": 1.606,
+      "Median": 1.632,
+      "Q75": 1.641,
+      "Max": 1.796,
+      "Skew": -0.023,
+      "Corr BW": 0.302,
+      "Corr BH": 0.057
+    },
+    {
+      "Cohort": "Vaghasia et al. (2025) [N=9]",
+      "Variable": "Voltage (V)",
+      "Mean": 22.0,
+      "SD": 1.732,
+      "Min": 20.0,
+      "Q25": 20.0,
+      "Median": 22.0,
+      "Q75": 24.0,
+      "Max": 24.0,
+      "Skew": 0.0,
+      "Corr BW": 0.953,
+      "Corr BH": -0.35
+    },
+    {
+      "Cohort": "Vaghasia et al. (2025) [N=9]",
+      "Variable": "GMR (%CO2)",
+      "Mean": 3.0,
+      "SD": 1.732,
+      "Min": 1.0,
+      "Q25": 1.0,
+      "Median": 3.0,
+      "Q75": 5.0,
+      "Max": 5.0,
+      "Skew": 0.0,
+      "Corr BW": -0.281,
+      "Corr BH": 0.112
+    },
+    {
+      "Cohort": "Vaghasia et al. (2025) [N=9]",
+      "Variable": "TS (mm/s)",
+      "Mean": 26.0,
+      "SD": 1.732,
+      "Min": 24.0,
+      "Q25": 24.0,
+      "Median": 26.0,
+      "Q75": 28.0,
+      "Max": 28.0,
+      "Skew": 0.0,
+      "Corr BW": -0.098,
+      "Corr BH": -0.89
+    },
+    {
+      "Cohort": "Vaghasia et al. (2025) [N=9]",
+      "Variable": "Exp BW (mm)",
+      "Mean": 7.984,
+      "SD": 1.116,
+      "Min": 6.23,
+      "Q25": 7.33,
+      "Median": 7.84,
+      "Q75": 8.98,
+      "Max": 9.46,
+      "Skew": -0.158,
+      "Corr BW": 1.0,
+      "Corr BH": -0.278
+    },
+    {
+      "Cohort": "Vaghasia et al. (2025) [N=9]",
+      "Variable": "Exp BH (mm)",
+      "Mean": 4.466,
+      "SD": 0.838,
+      "Min": 3.21,
+      "Q25": 3.94,
+      "Median": 4.32,
+      "Q75": 4.79,
+      "Max": 5.81,
+      "Skew": 0.458,
+      "Corr BW": -0.278,
+      "Corr BH": 1.0
+    },
+    {
+      "Cohort": "Vaghasia et al. (2025) [N=9]",
+      "Variable": "Exp Aspect Ratio (W/H)",
+      "Mean": 1.858,
+      "SD": 0.517,
+      "Min": 1.302,
+      "Q25": 1.493,
+      "Median": 1.924,
+      "Q75": 2.005,
+      "Max": 2.947,
+      "Skew": 1.103,
+      "Corr BW": 0.755,
+      "Corr BH": -0.811
+    }
+  ],
+  "mesh_gci": [
+    {
+      "Quantity": "Bead Width (BW)",
+      "f3 (0.65mm)": 7.8,
+      "f2 (0.50mm)": 7.6,
+      "f1 (0.38mm)": 7.6,
+      "r32": 1.3,
+      "r21": 1.316,
+      "Mode": "Converged (zero diff)",
+      "p_used": 2.0,
+      "f_ext21": 7.6,
+      "GCI_32 (%)": 4.77,
+      "GCI_21 (%)": 0.0,
+      "Asymp Ratio": NaN
+    },
+    {
+      "Quantity": "Bead Height (BH)",
+      "f3 (0.65mm)": 3.138,
+      "f2 (0.50mm)": 3.158,
+      "f1 (0.38mm)": 2.896,
+      "r32": 1.3,
+      "r21": 1.316,
+      "Mode": "Oscillatory (|e21/e32|=12.97)",
+      "p_used": 2.0,
+      "f_ext21": 2.537,
+      "GCI_32 (%)": 1.16,
+      "GCI_21 (%)": 15.48,
+      "Asymp Ratio": 0.043
+    }
+  ],
+  "mesh_ablation": [
+    {
+      "Case": "U0: Medium Uncal (h=0.50mm)",
+      "h (mm)": 0.5,
+      "Grid": "44x14x21",
+      "Total Cells": 12936,
+      "Contact Angle (deg)": 90.0,
+      "sigma_q (mm)": 2.5,
+      "eta": 0.7,
+      "Exp BW (mm)": 7.64,
+      "CFD BW (mm)": 8.2,
+      "BW Err (%)": 7.33,
+      "Exp BH (mm)": 3.18,
+      "CFD BH (mm)": 2.634,
+      "BH Err (%)": 17.18,
+      "Mean Err (%)": 12.25,
+      "Penetration (mm)": 0.3,
+      "Recycled (%)": 11.3,
+      "T_max (K)": 2427.6,
+      "Runtime (s)": 175.4
+    },
+    {
+      "Case": "G3: Coarse Calib (h=0.65mm)",
+      "h (mm)": 0.65,
+      "Grid": "34x11x16",
+      "Total Cells": 5984,
+      "Contact Angle (deg)": 122.0,
+      "sigma_q (mm)": 2.0,
+      "eta": 0.62,
+      "Exp BW (mm)": 7.64,
+      "CFD BW (mm)": 7.8,
+      "BW Err (%)": 2.09,
+      "Exp BH (mm)": 3.18,
+      "CFD BH (mm)": 3.138,
+      "BH Err (%)": 1.33,
+      "Mean Err (%)": 1.71,
+      "Penetration (mm)": 0.0,
+      "Recycled (%)": 8.3,
+      "T_max (K)": 2377.2,
+      "Runtime (s)": 83.7
+    },
+    {
+      "Case": "G2: Medium Calib (h=0.50mm)",
+      "h (mm)": 0.5,
+      "Grid": "44x14x21",
+      "Total Cells": 12936,
+      "Contact Angle (deg)": 122.0,
+      "sigma_q (mm)": 2.0,
+      "eta": 0.62,
+      "Exp BW (mm)": 7.64,
+      "CFD BW (mm)": 7.6,
+      "BW Err (%)": 0.52,
+      "Exp BH (mm)": 3.18,
+      "CFD BH (mm)": 3.158,
+      "BH Err (%)": 0.7,
+      "Mean Err (%)": 0.61,
+      "Penetration (mm)": 0.4,
+      "Recycled (%)": 10.8,
+      "T_max (K)": 2395.2,
+      "Runtime (s)": 182.6
+    },
+    {
+      "Case": "G1: Fine Calib   (h=0.38mm)",
+      "h (mm)": 0.38,
+      "Grid": "58x18x28",
+      "Total Cells": 29232,
+      "Contact Angle (deg)": 122.0,
+      "sigma_q (mm)": 2.0,
+      "eta": 0.62,
+      "Exp BW (mm)": 7.64,
+      "CFD BW (mm)": 7.6,
+      "BW Err (%)": 0.52,
+      "Exp BH (mm)": 3.18,
+      "CFD BH (mm)": 2.896,
+      "BH Err (%)": 8.94,
+      "Mean Err (%)": 4.73,
+      "Penetration (mm)": 0.271,
+      "Recycled (%)": 22.1,
+      "T_max (K)": 2416.9,
+      "Runtime (s)": 661.3
+    }
+  ],
+  "cfd_c1_c4": [
+    {
+      "Case": "C1 (Low HI, Fine Bead)",
+      "Protocol": "Blind Fixed-C2",
+      "Di Run": 34,
+      "WFS (m/min)": 3.0,
+      "TS (mm/s)": 8.0,
+      "I (A)": 122.0,
+      "V (V)": 14.4,
+      "eta": 0.62,
+      "Contact Angle (deg)": 122.0,
+      "sigma_q (mm)": 2.0,
+      "Eff HI (J/mm)": 136.2,
+      "Exp BW (mm)": 5.74,
+      "CFD BW (mm)": 4.667,
+      "BW Err (%)": 18.7,
+      "Exp BH (mm)": 1.94,
+      "CFD BH (mm)": 1.795,
+      "BH Err (%)": 7.48,
+      "Mean Err (%)": 13.09,
+      "Pen (mm)": 0.0,
+      "T_max (K)": 2147.2,
+      "Pool L (mm)": 8.0,
+      "Pool W (mm)": 4.0,
+      "Runtime (s)": 233.6
+    },
+    {
+      "Case": "C1 (Low HI, Fine Bead)",
+      "Protocol": "Regime-Calibrated",
+      "Di Run": 34,
+      "WFS (m/min)": 3.0,
+      "TS (mm/s)": 8.0,
+      "I (A)": 122.0,
+      "V (V)": 14.4,
+      "eta": 0.78,
+      "Contact Angle (deg)": 110.0,
+      "sigma_q (mm)": 2.2,
+      "Eff HI (J/mm)": 171.3,
+      "Exp BW (mm)": 5.74,
+      "CFD BW (mm)": 5.167,
+      "BW Err (%)": 9.99,
+      "Exp BH (mm)": 1.94,
+      "CFD BH (mm)": 1.766,
+      "BH Err (%)": 8.96,
+      "Mean Err (%)": 9.47,
+      "Pen (mm)": 0.0,
+      "T_max (K)": 2234.4,
+      "Pool L (mm)": 7.5,
+      "Pool W (mm)": 6.0,
+      "Runtime (s)": 220.4
+    },
+    {
+      "Case": "C2 (Optimal HI, Balanced)",
+      "Protocol": "Calibration Anchor (C2)",
+      "Di Run": 14,
+      "WFS (m/min)": 6.0,
+      "TS (mm/s)": 8.0,
+      "I (A)": 184.0,
+      "V (V)": 19.6,
+      "eta": 0.62,
+      "Contact Angle (deg)": 122.0,
+      "sigma_q (mm)": 2.0,
+      "Eff HI (J/mm)": 279.5,
+      "Exp BW (mm)": 7.64,
+      "CFD BW (mm)": 7.6,
+      "BW Err (%)": 0.52,
+      "Exp BH (mm)": 3.18,
+      "CFD BH (mm)": 3.158,
+      "BH Err (%)": 0.7,
+      "Mean Err (%)": 0.61,
+      "Pen (mm)": 0.4,
+      "T_max (K)": 2395.2,
+      "Pool L (mm)": 10.5,
+      "Pool W (mm)": 8.0,
+      "Runtime (s)": 182.6
+    },
+    {
+      "Case": "C2 (Optimal HI, Balanced)",
+      "Protocol": "Regime-Calibrated",
+      "Di Run": 14,
+      "WFS (m/min)": 6.0,
+      "TS (mm/s)": 8.0,
+      "I (A)": 184.0,
+      "V (V)": 19.6,
+      "eta": 0.62,
+      "Contact Angle (deg)": 122.0,
+      "sigma_q (mm)": 2.0,
+      "Eff HI (J/mm)": 279.5,
+      "Exp BW (mm)": 7.64,
+      "CFD BW (mm)": 7.6,
+      "BW Err (%)": 0.52,
+      "Exp BH (mm)": 3.18,
+      "CFD BH (mm)": 3.158,
+      "BH Err (%)": 0.7,
+      "Mean Err (%)": 0.61,
+      "Pen (mm)": 0.4,
+      "T_max (K)": 2395.2,
+      "Pool L (mm)": 10.5,
+      "Pool W (mm)": 8.0,
+      "Runtime (s)": 182.6
+    },
+    {
+      "Case": "C3 (High Speed, High Power)",
+      "Protocol": "Blind Fixed-C2",
+      "Di Run": 42,
+      "WFS (m/min)": 8.3,
+      "TS (mm/s)": 14.0,
+      "I (A)": 243.0,
+      "V (V)": 24.5,
+      "eta": 0.62,
+      "Contact Angle (deg)": 122.0,
+      "sigma_q (mm)": 2.0,
+      "Eff HI (J/mm)": 263.7,
+      "Exp BW (mm)": 6.727,
+      "CFD BW (mm)": 8.786,
+      "BW Err (%)": 30.6,
+      "Exp BH (mm)": 2.44,
+      "CFD BH (mm)": 2.657,
+      "BH Err (%)": 8.9,
+      "Mean Err (%)": 19.75,
+      "Pen (mm)": 0.786,
+      "T_max (K)": 2513.8,
+      "Pool L (mm)": 14.5,
+      "Pool W (mm)": 9.0,
+      "Runtime (s)": 216.4
+    },
+    {
+      "Case": "C3 (High Speed, High Power)",
+      "Protocol": "Regime-Calibrated",
+      "Di Run": 42,
+      "WFS (m/min)": 8.3,
+      "TS (mm/s)": 14.0,
+      "I (A)": 243.0,
+      "V (V)": 24.5,
+      "eta": 0.5,
+      "Contact Angle (deg)": 98.0,
+      "sigma_q (mm)": 1.65,
+      "Eff HI (J/mm)": 212.6,
+      "Exp BW (mm)": 6.727,
+      "CFD BW (mm)": 7.143,
+      "BW Err (%)": 6.18,
+      "Exp BH (mm)": 2.44,
+      "CFD BH (mm)": 2.67,
+      "BH Err (%)": 9.43,
+      "Mean Err (%)": 7.81,
+      "Pen (mm)": 0.464,
+      "T_max (K)": 2487.2,
+      "Pool L (mm)": 14.5,
+      "Pool W (mm)": 7.0,
+      "Runtime (s)": 213.8
+    },
+    {
+      "Case": "C4 (High HI, Heavy Deposit)",
+      "Protocol": "Blind Fixed-C2",
+      "Di Run": 30,
+      "WFS (m/min)": 8.0,
+      "TS (mm/s)": 8.0,
+      "I (A)": 240.0,
+      "V (V)": 19.0,
+      "eta": 0.62,
+      "Contact Angle (deg)": 122.0,
+      "sigma_q (mm)": 2.0,
+      "Eff HI (J/mm)": 353.4,
+      "Exp BW (mm)": 9.22,
+      "CFD BW (mm)": 9.0,
+      "BW Err (%)": 2.39,
+      "Exp BH (mm)": 3.187,
+      "CFD BH (mm)": 3.31,
+      "BH Err (%)": 3.86,
+      "Mean Err (%)": 3.12,
+      "Pen (mm)": 0.5,
+      "T_max (K)": 2430.7,
+      "Pool L (mm)": 11.5,
+      "Pool W (mm)": 9.0,
+      "Runtime (s)": 207.5
+    },
+    {
+      "Case": "C4 (High HI, Heavy Deposit)",
+      "Protocol": "Regime-Calibrated",
+      "Di Run": 30,
+      "WFS (m/min)": 8.0,
+      "TS (mm/s)": 8.0,
+      "I (A)": 240.0,
+      "V (V)": 19.0,
+      "eta": 0.6,
+      "Contact Angle (deg)": 114.0,
+      "sigma_q (mm)": 1.9,
+      "Eff HI (J/mm)": 342.0,
+      "Exp BW (mm)": 9.22,
+      "CFD BW (mm)": 9.0,
+      "BW Err (%)": 2.39,
+      "Exp BH (mm)": 3.187,
+      "CFD BH (mm)": 3.261,
+      "BH Err (%)": 2.34,
+      "Mean Err (%)": 2.36,
+      "Pen (mm)": 0.5,
+      "T_max (K)": 2421.5,
+      "Pool L (mm)": 11.5,
+      "Pool W (mm)": 9.0,
+      "Runtime (s)": 265.8
+    }
+  ],
+  "analytical_coeffs": {
+    "di_c_ar": [
+      0.7412586371749281,
+      0.11230582003734219,
+      -0.09442543369801001,
+      0.22174929193840023
+    ],
+    "di_c_phi": [
+      0.7832810852529419,
+      -0.3053184923026066,
+      0.28210871594055625,
+      -0.22033228547481332
+    ],
+    "ch_c_ar": [
+      0.5263678290060783,
+      -0.02925141971154167,
+      0.9772057496022077,
+      -0.04487470739823439
+    ],
+    "ch_c_phi": [
+      -1.7498878994131604,
+      0.8471029485481741,
+      1.9841769414718513,
+      1.1374628520564718
+    ],
+    "uni_c_ar": [
+      0.7943512313325594,
+      0.08917467807831453,
+      -0.030633463327743332,
+      0.1927043245854214,
+      -0.34999282946181154
+    ],
+    "uni_c_phi": [
+      0.5876053573743235,
+      -0.21941215752813242,
+      0.14807729172985554,
+      -0.13407088385324695,
+      -0.3963385162155926
+    ],
+    "vg_c_bw": [
+      1.8984855338071083,
+      1.7089763449642577,
+      -0.05813877352971533,
+      -0.2658758672236847
+    ],
+    "vg_c_bh": [
+      1.5616847570363719,
+      -0.8537235544079302,
+      0.034264744831496746,
+      -2.498305911319748
+    ],
+    "ar_const_di": 2.6378747513409597,
+    "ar_const_ch": 1.6279717105721467,
+    "di_loocv_bw_rmse": 0.43383021347591494,
+    "di_loocv_bh_rmse": 0.2137433561808204
+  },
+  "analytical_summary": [
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BW",
+      "Model": "OpenWAAM Default (AR=3.50)",
+      "Eval": "Full",
+      "R2": 0.32201953359389024,
+      "MAE": 0.8635707241238273,
+      "MSE": 1.0838188022474047,
+      "RMSE": 1.0410661853347292,
+      "MAPE (%)": 11.304309752250926,
+      "Max Err (%)": 30.95716067311368
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BW",
+      "Model": "Constant-AR BeadModel (AR=2.64)",
+      "Eval": "Full",
+      "R2": 0.8258072373915715,
+      "MAE": 0.44755071358295295,
+      "MSE": 0.278464352123895,
+      "RMSE": 0.5276972163313873,
+      "MAPE (%)": 6.035316803122467,
+      "Max Err (%)": 16.973288318273482
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BW",
+      "Model": "Mass-Conserving Wetting (phi_A=1)",
+      "Eval": "Full",
+      "R2": 0.8426302515859135,
+      "MAE": 0.44997158700443507,
+      "MSE": 0.25157110077263656,
+      "RMSE": 0.5015686401407454,
+      "MAPE (%)": 6.21212210545257,
+      "Max Err (%)": 17.92550187480966
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BW",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "Full",
+      "R2": 0.8959699886161366,
+      "MAE": 0.3163818219301329,
+      "MSE": 0.16630225784160824,
+      "RMSE": 0.4078017383994436,
+      "MAPE (%)": 4.099949857703321,
+      "Max Err (%)": 9.969205122752461
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BW",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "5-Fold",
+      "R2": 0.8766170004535038,
+      "MAE": 0.34079504283941386,
+      "MSE": 0.19723992270018378,
+      "RMSE": 0.4441170146483737,
+      "MAPE (%)": 4.3944422421829055,
+      "Max Err (%)": 11.252739280393403
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BW",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "LOOCV",
+      "R2": 0.8822664906343762,
+      "MAE": 0.33508470821587416,
+      "MSE": 0.18820865412455792,
+      "RMSE": 0.43383021347591494,
+      "MAPE (%)": 4.342700509055521,
+      "Max Err (%)": 11.587782537792068
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BH",
+      "Model": "OpenWAAM Default (AR=3.50)",
+      "Eval": "Full",
+      "R2": -0.017172834626858924,
+      "MAE": 0.47937178956295456,
+      "MSE": 0.2847369894295962,
+      "RMSE": 0.5336075237752895,
+      "MAPE (%)": 16.523968639252043,
+      "Max Err (%)": 33.23575459104152
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BH",
+      "Model": "Constant-AR BeadModel (AR=2.64)",
+      "Eval": "Full",
+      "R2": 0.7370203324901635,
+      "MAE": 0.21744895982202037,
+      "MSE": 0.07361584605768215,
+      "RMSE": 0.27132240242501565,
+      "MAPE (%)": 7.563622515797338,
+      "Max Err (%)": 23.095654308158302
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BH",
+      "Model": "Mass-Conserving Wetting (phi_A=1)",
+      "Eval": "Full",
+      "R2": 0.7792062954912425,
+      "MAE": 0.19160077495973157,
+      "MSE": 0.061806737819432724,
+      "RMSE": 0.2486096092660795,
+      "MAPE (%)": 6.746865232464434,
+      "Max Err (%)": 22.09387369875038
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BH",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "Full",
+      "R2": 0.8510073518494338,
+      "MAE": 0.16634351472590653,
+      "MSE": 0.041707482383854744,
+      "RMSE": 0.20422409844054826,
+      "MAPE (%)": 5.98514773133044,
+      "Max Err (%)": 17.246100089167243
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BH",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "5-Fold",
+      "R2": 0.8355849706425031,
+      "MAE": 0.17209196954388264,
+      "MSE": 0.04602466648984586,
+      "RMSE": 0.21453360223947637,
+      "MAPE (%)": 6.202792175103653,
+      "Max Err (%)": 18.984447405812713
+    },
+    {
+      "Dataset": "Di et al. (2024) [N=85]",
+      "Target": "BH",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "LOOCV",
+      "R2": 0.8367940029673887,
+      "MAE": 0.17416742699500046,
+      "MSE": 0.04568622231144106,
+      "RMSE": 0.2137433561808204,
+      "MAPE (%)": 6.274007330759707,
+      "Max Err (%)": 18.45669733576926
+    },
+    {
+      "Dataset": "Chaudhari et al. (2022) [N=15]",
+      "Target": "BW",
+      "Model": "OpenWAAM Default (AR=3.50)",
+      "Eval": "Full",
+      "R2": -22.239048100862313,
+      "MAE": 6.052184961724424,
+      "MSE": 37.27568103696289,
+      "RMSE": 6.1053813179000445,
+      "MAPE (%)": 78.8276383750164,
+      "Max Err (%)": 106.96495216895272
+    },
+    {
+      "Dataset": "Chaudhari et al. (2022) [N=15]",
+      "Target": "BW",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "Full",
+      "R2": 0.8814622736064988,
+      "MAE": 0.37798680979119564,
+      "MSE": 0.19013577753759095,
+      "RMSE": 0.43604561405613396,
+      "MAPE (%)": 4.90914744980826,
+      "Max Err (%)": 10.826941199368063
+    },
+    {
+      "Dataset": "Chaudhari et al. (2022) [N=15]",
+      "Target": "BW",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "LOOCV",
+      "R2": 0.7698679616963242,
+      "MAE": 0.518663516041155,
+      "MSE": 0.3691342441808379,
+      "RMSE": 0.6075641893502595,
+      "MAPE (%)": 6.735463518557557,
+      "Max Err (%)": 16.064444573392407
+    },
+    {
+      "Dataset": "Chaudhari et al. (2022) [N=15]",
+      "Target": "BH",
+      "Model": "OpenWAAM Default (AR=3.50)",
+      "Eval": "Full",
+      "R2": -0.7457595491034192,
+      "MAE": 0.8697566776025456,
+      "MSE": 0.9564776042666422,
+      "RMSE": 0.9779967301922038,
+      "MAPE (%)": 17.032843507119438,
+      "Max Err (%)": 28.19228334863865
+    },
+    {
+      "Dataset": "Chaudhari et al. (2022) [N=15]",
+      "Target": "BH",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "Full",
+      "R2": 0.9181601354430806,
+      "MAE": 0.1785508954642421,
+      "MSE": 0.044838934219268906,
+      "RMSE": 0.21175205835898953,
+      "MAPE (%)": 3.7461072680976173,
+      "Max Err (%)": 8.116794178839159
+    },
+    {
+      "Dataset": "Chaudhari et al. (2022) [N=15]",
+      "Target": "BH",
+      "Model": "Calibrated Mass-Conserving (AR, phi_A)",
+      "Eval": "LOOCV",
+      "R2": 0.8584802217969361,
+      "MAE": 0.23724956797680952,
+      "MSE": 0.07753673664940347,
+      "RMSE": 0.2784541912943734,
+      "MAPE (%)": 4.9626830343916675,
+      "Max Err (%)": 11.454506959195053
+    },
+    {
+      "Dataset": "Unified Mass-Conserving [N=100]",
+      "Target": "BW",
+      "Model": "Unified (AR, phi_A + Regime)",
+      "Eval": "Full",
+      "R2": 0.8534948764797224,
+      "MAE": 0.37810649931346674,
+      "MSE": 0.2380580955240056,
+      "RMSE": 0.4879119751799556,
+      "MAPE (%)": 4.945882154758658,
+      "Max Err (%)": 17.666834264478553
+    },
+    {
+      "Dataset": "Unified Mass-Conserving [N=100]",
+      "Target": "BW",
+      "Model": "Unified (AR, phi_A + Regime)",
+      "Eval": "5-Fold",
+      "R2": 0.8305026002644197,
+      "MAE": 0.40523568111664704,
+      "MSE": 0.27541854651751146,
+      "RMSE": 0.5248033408025443,
+      "MAPE (%)": 5.285111929784428,
+      "Max Err (%)": 19.025801121446825
+    },
+    {
+      "Dataset": "Unified Mass-Conserving [N=100]",
+      "Target": "BW",
+      "Model": "Unified (AR, phi_A + Regime)",
+      "Eval": "LOOCV",
+      "R2": 0.8328239399299082,
+      "MAE": 0.4018417840822363,
+      "MSE": 0.2716465712680996,
+      "RMSE": 0.5211972479475497,
+      "MAPE (%)": 5.257600360038051,
+      "Max Err (%)": 19.267300442701544
+    },
+    {
+      "Dataset": "Unified Mass-Conserving [N=100]",
+      "Target": "BH",
+      "Model": "Unified (AR, phi_A + Regime)",
+      "Eval": "Full",
+      "R2": 0.912039369197565,
+      "MAE": 0.20333084109106467,
+      "MSE": 0.07324838969345093,
+      "RMSE": 0.2706443971218524,
+      "MAPE (%)": 6.341127187959091,
+      "Max Err (%)": 18.786674924763563
+    },
+    {
+      "Dataset": "Unified Mass-Conserving [N=100]",
+      "Target": "BH",
+      "Model": "Unified (AR, phi_A + Regime)",
+      "Eval": "5-Fold",
+      "R2": 0.9069943035924127,
+      "MAE": 0.21038389288488027,
+      "MSE": 0.07744962072265124,
+      "RMSE": 0.2782977195786039,
+      "MAPE (%)": 6.6018438338205225,
+      "Max Err (%)": 20.64484862140378
+    },
+    {
+      "Dataset": "Unified Mass-Conserving [N=100]",
+      "Target": "BH",
+      "Model": "Unified (AR, phi_A + Regime)",
+      "Eval": "LOOCV",
+      "R2": 0.9005169997615642,
+      "MAE": 0.21469869301524752,
+      "MSE": 0.08284353469116892,
+      "RMSE": 0.28782552821313284,
+      "MAPE (%)": 6.675344156438637,
+      "Max Err (%)": 20.053782838295565
+    },
+    {
+      "Dataset": "Vaghasia et al. (2025) [N=9]*",
+      "Target": "BW",
+      "Model": "Taguchi Power-Law (V, GMR, TS)",
+      "Eval": "Full",
+      "R2": 0.9920419493515638,
+      "MAE": 0.08914300429300928,
+      "MSE": 0.00881736292240519,
+      "RMSE": 0.09390081427977709,
+      "MAPE (%)": 1.146258467399134,
+      "Max Err (%)": 1.9902367308491842
+    },
+    {
+      "Dataset": "Vaghasia et al. (2025) [N=9]*",
+      "Target": "BW",
+      "Model": "Taguchi Power-Law (V, GMR, TS)",
+      "Eval": "LOOCV",
+      "R2": 0.9714713629985892,
+      "MAE": 0.16775182677107806,
+      "MSE": 0.03160916626893108,
+      "RMSE": 0.17778966862259202,
+      "MAPE (%)": 2.169676945595239,
+      "Max Err (%)": 4.669383826395107
+    },
+    {
+      "Dataset": "Vaghasia et al. (2025) [N=9]*",
+      "Target": "BH",
+      "Model": "Taguchi Power-Law (V, GMR, TS)",
+      "Eval": "Full",
+      "R2": 0.944096235771632,
+      "MAE": 0.15500944518025006,
+      "MSE": 0.03490023688881999,
+      "RMSE": 0.1868160509400089,
+      "MAPE (%)": 3.4242861724946554,
+      "Max Err (%)": 6.608098044328542
+    },
+    {
+      "Dataset": "Vaghasia et al. (2025) [N=9]*",
+      "Target": "BH",
+      "Model": "Taguchi Power-Law (V, GMR, TS)",
+      "Eval": "LOOCV",
+      "R2": 0.8538068779608703,
+      "MAE": 0.2615738049316632,
+      "MSE": 0.09126710269167775,
+      "RMSE": 0.30210445659022933,
+      "MAPE (%)": 5.816935185283962,
+      "Max Err (%)": 9.867549470963272
+    }
+  ],
+  "parts_summary": [
+    {
+      "Part": "P1: Thin Wall",
+      "Application": "Aerospace / Marine Structural Stiffener",
+      "Layers": 5,
+      "Distortion Mode": "wall",
+      "Weld Len (m)": 0.4,
+      "Arc Time (s)": 50.0,
+      "Build Time (s)": 120.2,
+      "Mass (g)": 55.6,
+      "Peak T (K)": 2521.1,
+      "Pool W (mm)": 7.25,
+      "Pool D (mm)": 2.18,
+      "t8/5 Med (s)": 11.01,
+      "Max Interpass (K)": 797.8,
+      "Max Disp (mm)": 0.318,
+      "Sub Bow (mm)": 0.04,
+      "Max VM (MPa)": 301.7,
+      "Mean VM (MPa)": 44.4,
+      "Defect Score": 0.0464,
+      "Cost (GBP)": 32.26,
+      "Runtime (s)": 13.7
+    },
+    {
+      "Part": "P2: Cylinder",
+      "Application": "Nuclear / Petrochemical Pressure Vessel",
+      "Layers": 4,
+      "Distortion Mode": "wall",
+      "Weld Len (m)": 0.703,
+      "Arc Time (s)": 87.9,
+      "Build Time (s)": 146.5,
+      "Mass (g)": 92.6,
+      "Peak T (K)": 2648.0,
+      "Pool W (mm)": 9.71,
+      "Pool D (mm)": 2.17,
+      "t8/5 Med (s)": 11.63,
+      "Max Interpass (K)": 634.2,
+      "Max Disp (mm)": 0.197,
+      "Sub Bow (mm)": 0.152,
+      "Max VM (MPa)": 302.8,
+      "Mean VM (MPa)": 97.9,
+      "Defect Score": 0.0195,
+      "Cost (GBP)": 33.09,
+      "Runtime (s)": 72.5
+    },
+    {
+      "Part": "P3: Solid Block",
+      "Application": "Offshore Heavy Flange / Tooling Die",
+      "Layers": 4,
+      "Distortion Mode": "block",
+      "Weld Len (m)": 0.649,
+      "Arc Time (s)": 81.2,
+      "Build Time (s)": 139.1,
+      "Mass (g)": 88.0,
+      "Peak T (K)": 2541.6,
+      "Pool W (mm)": 8.35,
+      "Pool D (mm)": 2.57,
+      "t8/5 Med (s)": 15.03,
+      "Max Interpass (K)": 867.3,
+      "Max Disp (mm)": 0.329,
+      "Sub Bow (mm)": 0.125,
+      "Max VM (MPa)": 302.1,
+      "Mean VM (MPa)": 130.5,
+      "Defect Score": 0.1034,
+      "Cost (GBP)": 32.93,
+      "Runtime (s)": 9.9
+    },
+    {
+      "Part": "P4: Bell Nozzle",
+      "Application": "Aerospace Propulsion Exhaust Duct",
+      "Layers": 5,
+      "Distortion Mode": "wall",
+      "Weld Len (m)": 0.698,
+      "Arc Time (s)": 87.3,
+      "Build Time (s)": 157.0,
+      "Mass (g)": 91.7,
+      "Peak T (K)": 2536.3,
+      "Pool W (mm)": 12.53,
+      "Pool D (mm)": 2.9,
+      "t8/5 Med (s)": 15.71,
+      "Max Interpass (K)": 960.3,
+      "Max Disp (mm)": 0.261,
+      "Sub Bow (mm)": 0.152,
+      "Max VM (MPa)": 301.9,
+      "Mean VM (MPa)": 85.6,
+      "Defect Score": 0.1974,
+      "Cost (GBP)": 33.21,
+      "Runtime (s)": 62.6
+    },
+    {
+      "Part": "P5: Impeller",
+      "Application": "Turbomachinery Centrifugal Compressor",
+      "Layers": 4,
+      "Distortion Mode": "isotropic",
+      "Weld Len (m)": 2.663,
+      "Arc Time (s)": 332.9,
+      "Build Time (s)": 414.2,
+      "Mass (g)": 253.4,
+      "Peak T (K)": 2577.2,
+      "Pool W (mm)": 9.45,
+      "Pool D (mm)": 2.3,
+      "t8/5 Med (s)": 25.97,
+      "Max Interpass (K)": 961.4,
+      "Max Disp (mm)": 0.358,
+      "Sub Bow (mm)": 0.212,
+      "Max VM (MPa)": 302.3,
+      "Mean VM (MPa)": 98.2,
+      "Defect Score": 0.0084,
+      "Cost (GBP)": 38.76,
+      "Runtime (s)": 177.8
+    }
+  ],
+  "parts_defects": [
+    {
+      "Part": "P1: Thin Wall",
+      "LoF Frac (%)": 2.79,
+      "LoF Mean": 0.0403,
+      "Vapor Frac (%)": 0.0,
+      "Melt Res Frac (%)": 0.0,
+      "Melt Res Mean": 0.0,
+      "Slow Cool Frac (%)": 1.84,
+      "Slow Cool Mean": 0.0379,
+      "Time Crit Frac (%)": 0.0,
+      "Composite Score": 0.0464
+    },
+    {
+      "Part": "P2: Cylinder",
+      "LoF Frac (%)": 1.01,
+      "LoF Mean": 0.0163,
+      "Vapor Frac (%)": 0.0,
+      "Melt Res Frac (%)": 0.0,
+      "Melt Res Mean": 0.0,
+      "Slow Cool Frac (%)": 0.94,
+      "Slow Cool Mean": 0.0147,
+      "Time Crit Frac (%)": 0.0,
+      "Composite Score": 0.0195
+    },
+    {
+      "Part": "P3: Solid Block",
+      "LoF Frac (%)": 3.11,
+      "LoF Mean": 0.04,
+      "Vapor Frac (%)": 0.0,
+      "Melt Res Frac (%)": 0.0,
+      "Melt Res Mean": 0.0,
+      "Slow Cool Frac (%)": 7.23,
+      "Slow Cool Mean": 0.0869,
+      "Time Crit Frac (%)": 0.0,
+      "Composite Score": 0.1034
+    },
+    {
+      "Part": "P4: Bell Nozzle",
+      "LoF Frac (%)": 3.34,
+      "LoF Mean": 0.0392,
+      "Vapor Frac (%)": 0.0,
+      "Melt Res Frac (%)": 0.0,
+      "Melt Res Mean": 0.0,
+      "Slow Cool Frac (%)": 16.41,
+      "Slow Cool Mean": 0.1778,
+      "Time Crit Frac (%)": 0.0,
+      "Composite Score": 0.1974
+    },
+    {
+      "Part": "P5: Impeller",
+      "LoF Frac (%)": 0.45,
+      "LoF Mean": 0.0109,
+      "Vapor Frac (%)": 0.0,
+      "Melt Res Frac (%)": 0.0,
+      "Melt Res Mean": 0.0,
+      "Slow Cool Frac (%)": 0.39,
+      "Slow Cool Mean": 0.0053,
+      "Time Crit Frac (%)": 0.0,
+      "Composite Score": 0.0084
+    }
+  ],
+  "parts_costs": [
+    {
+      "Part": "P1: Thin Wall",
+      "Mass (g)": 55.6,
+      "Wire (GBP)": 0.68,
+      "Gas (GBP)": 0.062,
+      "Electricity (GBP)": 0.011,
+      "Machine (GBP)": 1.001,
+      "Labour (GBP)": 0.501,
+      "Setup (GBP)": 30.0,
+      "Total (GBP)": 32.26,
+      "Unit Cost (GBP/kg)": 580.6
+    },
+    {
+      "Part": "P2: Cylinder",
+      "Mass (g)": 92.6,
+      "Wire (GBP)": 1.134,
+      "Gas (GBP)": 0.11,
+      "Electricity (GBP)": 0.018,
+      "Machine (GBP)": 1.22,
+      "Labour (GBP)": 0.61,
+      "Setup (GBP)": 30.0,
+      "Total (GBP)": 33.09,
+      "Unit Cost (GBP/kg)": 357.3
+    },
+    {
+      "Part": "P3: Solid Block",
+      "Mass (g)": 88.0,
+      "Wire (GBP)": 1.077,
+      "Gas (GBP)": 0.101,
+      "Electricity (GBP)": 0.016,
+      "Machine (GBP)": 1.159,
+      "Labour (GBP)": 0.58,
+      "Setup (GBP)": 30.0,
+      "Total (GBP)": 32.93,
+      "Unit Cost (GBP/kg)": 374.4
+    },
+    {
+      "Part": "P4: Bell Nozzle",
+      "Mass (g)": 91.7,
+      "Wire (GBP)": 1.123,
+      "Gas (GBP)": 0.109,
+      "Electricity (GBP)": 0.018,
+      "Machine (GBP)": 1.309,
+      "Labour (GBP)": 0.654,
+      "Setup (GBP)": 30.0,
+      "Total (GBP)": 33.21,
+      "Unit Cost (GBP/kg)": 362.0
+    },
+    {
+      "Part": "P5: Impeller",
+      "Mass (g)": 253.4,
+      "Wire (GBP)": 3.102,
+      "Gas (GBP)": 0.416,
+      "Electricity (GBP)": 0.063,
+      "Machine (GBP)": 3.452,
+      "Labour (GBP)": 1.726,
+      "Setup (GBP)": 30.0,
+      "Total (GBP)": 38.76,
+      "Unit Cost (GBP/kg)": 153.0
+    }
+  ],
+  "unknown_u1_u3": [
+    {
+      "Case": "U1 (Precision Thin-Wall, Low HI)",
+      "Target App": "Thin-Wall Aerospace / Biomedical Rib",
+      "WFS (m/min)": 4.2,
+      "TS (mm/s)": 9.5,
+      "I (A)": 148.0,
+      "V (V)": 17.2,
+      "Mapped eta": 0.701,
+      "Mapped ca (deg)": 109.2,
+      "Mapped sq (mm)": 2.06,
+      "Eff HI (J/mm)": 187.9,
+      "OpenWAAM Area (mm2)": 8.17,
+      "3D CFD BW (mm)": 5.833,
+      "CFD BW GCI Band (+-mm)": 0.0,
+      "BeadModel BW (mm)": 6.111,
+      "3D CFD BH (mm)": 2.438,
+      "CFD BH GCI Band (+-mm)": 0.377,
+      "BeadModel BH (mm)": 2.325,
+      "CFD Pen (mm)": 0.0,
+      "Dilution (%)": 0.0,
+      "Aspect W/H": 2.39,
+      "T_max (K)": 2367.3,
+      "Pool L (mm)": 9.5,
+      "Pool W (mm)": 6.0,
+      "CFD-BM Diff (%)": "4.54 / 4.82",
+      "Runtime (s)": 179.8
+    },
+    {
+      "Case": "U2 (Balanced Structural, Mid HI)",
+      "Target App": "Pressure Vessel / Piping Wall",
+      "WFS (m/min)": 6.5,
+      "TS (mm/s)": 9.0,
+      "I (A)": 198.0,
+      "V (V)": 20.4,
+      "Mapped eta": 0.63,
+      "Mapped ca (deg)": 112.7,
+      "Mapped sq (mm)": 1.95,
+      "Eff HI (J/mm)": 282.7,
+      "OpenWAAM Area (mm2)": 13.34,
+      "3D CFD BW (mm)": 8.0,
+      "CFD BW GCI Band (+-mm)": 0.0,
+      "BeadModel BW (mm)": 7.569,
+      "3D CFD BH (mm)": 2.858,
+      "CFD BH GCI Band (+-mm)": 0.442,
+      "BeadModel BH (mm)": 2.804,
+      "CFD Pen (mm)": 0.5,
+      "Dilution (%)": 14.9,
+      "Aspect W/H": 2.8,
+      "T_max (K)": 2436.4,
+      "Pool L (mm)": 11.5,
+      "Pool W (mm)": 8.0,
+      "CFD-BM Diff (%)": "5.69 / 1.94",
+      "Runtime (s)": 192.8
+    },
+    {
+      "Case": "U3 (Heavy Deposition, High HI)",
+      "Target App": "Offshore Heavy Flange / Die",
+      "WFS (m/min)": 7.2,
+      "TS (mm/s)": 7.5,
+      "I (A)": 215.0,
+      "V (V)": 20.5,
+      "Mapped eta": 0.622,
+      "Mapped ca (deg)": 118.2,
+      "Mapped sq (mm)": 1.97,
+      "Eff HI (J/mm)": 365.4,
+      "OpenWAAM Area (mm2)": 17.73,
+      "3D CFD BW (mm)": 8.6,
+      "CFD BW GCI Band (+-mm)": 0.0,
+      "BeadModel BW (mm)": 8.493,
+      "3D CFD BH (mm)": 3.289,
+      "CFD BH GCI Band (+-mm)": 0.509,
+      "BeadModel BH (mm)": 3.174,
+      "CFD Pen (mm)": 0.5,
+      "Dilution (%)": 13.2,
+      "Aspect W/H": 2.61,
+      "T_max (K)": 2497.2,
+      "Pool L (mm)": 12.5,
+      "Pool W (mm)": 8.0,
+      "CFD-BM Diff (%)": "1.26 / 3.64",
+      "Runtime (s)": 286.8
+    }
+  ],
+  "mapping_coeffs": {
+    "b_eta": [
+      1.0443385635922944,
+      -0.0015442020665901634,
+      -0.012078390100777282
+    ],
+    "b_ca": [
+      134.74601352213287,
+      0.036739380022954904,
+      -3.2624059191221737
+    ],
+    "b_sq": [
+      2.8016009695114152,
+      -0.0025545350172217003,
+      -0.03791778288046666
+    ]
+  },
+  "figures_600dpi": {
+    "Fig_01_SS316L_Properties_Compositions.png": {
+      "size_px": [
+        5037,
+        2127
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Fig_02_Literature_Envelope_Mass_Conservation.png": {
+      "size_px": [
+        5157,
+        3837
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Fig_02b_Data_Distributions_Correlations.png": {
+      "size_px": [
+        5277,
+        3417
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Fig_03_GCI_and_Wetting_Calibration.png": {
+      "size_px": [
+        5156,
+        3837
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Fig_04_CFD_Regime_Validation_C1_to_C4.png": {
+      "size_px": [
+        5276,
+        3477
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Fig_05_Analytical_BeadModel_Validation_N109.png": {
+      "size_px": [
+        5637,
+        2127
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Fig_06_MultiPart_SS316L_Components.png": {
+      "size_px": [
+        5396,
+        3509
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Fig_07_Unknown_Benchmarks_U1_to_U3.png": {
+      "size_px": [
+        5276,
+        3417
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_04_1_SS316L_CFD_C1_LowHI.png": {
+      "size_px": [
+        6237,
+        2067
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_04_2_SS316L_CFD_C2_Optimal.png": {
+      "size_px": [
+        6237,
+        2067
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_04_3_SS316L_CFD_C3_HighSpd.png": {
+      "size_px": [
+        6237,
+        2067
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_04_4_SS316L_CFD_C4_HighHI.png": {
+      "size_px": [
+        6237,
+        2067
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_06_1_SS316L_P1_ThinWall.png": {
+      "size_px": [
+        6344,
+        2097
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_06_2_SS316L_P2_Cylinder.png": {
+      "size_px": [
+        6324,
+        2097
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_06_3_SS316L_P3_SolidBlock.png": {
+      "size_px": [
+        6345,
+        2097
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_06_4_SS316L_P4_BellNozzle.png": {
+      "size_px": [
+        6374,
+        2097
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_06_5_SS316L_P5_Impeller.png": {
+      "size_px": [
+        6337,
+        2097
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_07_1_Unknown_U1_Precision_LowHI.png": {
+      "size_px": [
+        6237,
+        2067
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_07_2_Unknown_U2_Balanced_MidWin.png": {
+      "size_px": [
+        6237,
+        2067
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_07_3_Unknown_U3_Heavy_HighProd.png": {
+      "size_px": [
+        6237,
+        2067
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    }
+  },
+  "animations_gif": [
+    "Animation_01_SS316L_Mesh_GCI_Calibration.gif",
+    "Animation_04_1_SS316L_CFD_C1_LowHI.gif",
+    "Animation_04_2_SS316L_CFD_C2_Optimal.gif",
+    "Animation_04_3_SS316L_CFD_C3_HighSpd.gif",
+    "Animation_04_4_SS316L_CFD_C4_HighHI.gif",
+    "Animation_06_1_SS316L_P1_ThinWall.gif",
+    "Animation_06_2_SS316L_P2_Cylinder.gif",
+    "Animation_06_3_SS316L_P3_SolidBlock.gif",
+    "Animation_06_4_SS316L_P4_BellNozzle.gif",
+    "Animation_06_5_SS316L_P5_Impeller.gif",
+    "Animation_07_1_Unknown_U1_Precision_LowHI.gif",
+    "Animation_07_2_Unknown_U2_Balanced_MidWin.gif",
+    "Animation_07_3_Unknown_U3_Heavy_HighProd.gif"
+  ]
+}

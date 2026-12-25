@@ -1,0 +1,3 @@
+Quantity,f3 (0.65mm),f2 (0.50mm),f1 (0.38mm),r32,r21,Mode,p_used,f_ext21,GCI_32 (%),GCI_21 (%),Asymp Ratio
+Bead Width (BW),7.8,7.6,7.6,1.3,1.316,Converged (zero diff),2.0,7.6,4.77,0.0,
+Bead Height (BH),3.138,3.158,2.896,1.3,1.316,Oscillatory (|e21/e32|=12.97),2.0,2.537,1.16,15.48,0.043

@@ -1,0 +1,6 @@
+Part,LoF Frac (%),LoF Mean,Vapor Frac (%),Melt Res Frac (%),Melt Res Mean,Slow Cool Frac (%),Slow Cool Mean,Time Crit Frac (%),Composite Score
+P1: Thin Wall,2.79,0.0403,0.0,0.0,0.0,1.84,0.0379,0.0,0.0464
+P2: Cylinder,1.01,0.0163,0.0,0.0,0.0,0.94,0.0147,0.0,0.0195
+P3: Solid Block,3.11,0.04,0.0,0.0,0.0,7.23,0.0869,0.0,0.1034
+P4: Bell Nozzle,3.34,0.0392,0.0,0.0,0.0,16.41,0.1778,0.0,0.1974
+P5: Impeller,0.45,0.0109,0.0,0.0,0.0,0.39,0.0053,0.0,0.0084

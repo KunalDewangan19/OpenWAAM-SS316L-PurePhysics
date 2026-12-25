@@ -1,0 +1,8 @@
+Study,DOI,Alloy & Wire,N,Status,Objective Basis
+Di et al. (2024),10.3390/mi15050615,ER316L (1.2 mm) on SS316L,85,Included (Primary + CFD),"Complete WFS, TS, I, V, BW, BH (mean/SD); fill ~ 0.65 matches parabolic mass conservation."
+Chaudhari et al. (2022),10.3390/met12071232,ER316L (1.2 mm) on SS316L,15,Included (Mass-Conserving Cohort),"Complete WFS, TS, V, BW, BH; low-TS GMAW regime (2.08-2.92 mm/s) testing dilution boundary."
+Vaghasia et al. (2025),10.3390/engproc2025114013,SS316L (1.2 mm) on SS316L,9,Included (Separate Taguchi Cohort),"SS316L Taguchi L9; WFS and I unreported, so evaluated separately without pooling into A_fed."
+Patel et al. (2025),10.3390/engproc2025114014,80B2 cored wire on mild steel,15,Excluded (Out of Alloy Scope),Low-alloy 80B2 steel wire rather than SS316L/ER316L.
+Pereira et al. (2024),10.3390/ma17225422,ER316LSi (1.0 mm) on S275JR,7,Excluded (Wire/Substrate Mismatch),1.0 mm wire on bimetallic S275JR mild steel; V and I not tabulated.
+Subadra et al. (2024),10.1007/s40194-024-01855-w,316L (1.0 mm) MIG,58,Excluded (Wire Diameter Mismatch),1.0 mm wire diameter (distinct melting/droplet scale from 1.2 mm ER316L cohort).
+Wang et al. (2024),10.5937/fme2404563W,ER316L (1.2 mm) on Q235,18,Excluded (Substrate Mismatch),Deposited on Q235 carbon steel substrate rather than homogeneous SS316L substrate.

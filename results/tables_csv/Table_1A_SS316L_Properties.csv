@@ -1,0 +1,24 @@
+Category,Property,Symbol,Value,Unit
+Thermal,Density,rho,7300.0,kg/m^3
+Thermal,Solidus Temperature,T_s,1658.0,K
+Thermal,Liquidus Temperature,T_l,1723.0,K
+Thermal,Mushy Zone Range,Delta T,65.0,K
+Thermal,Boiling Temperature,T_b,3090.0,K
+Thermal,Solid Thermal Conductivity,k_s,25.0,W/(m K)
+Thermal,Liquid Thermal Conductivity,k_l,30.0,W/(m K)
+Thermal,Solid Specific Heat,cp_s,600.0,J/(kg K)
+Thermal,Liquid Specific Heat,cp_l,775.0,J/(kg K)
+Thermal,Solid Thermal Diffusivity,alpha_s,5.708,mm^2/s
+Thermal,Liquid Thermal Diffusivity,alpha_l,5.303,mm^2/s
+Thermal,Latent Heat of Fusion,L_f,270.0,kJ/kg
+Thermal,Latent Heat of Vaporization,L_v,6100.0,kJ/kg
+Thermal,Surface Emissivity,eps,0.4,-
+Fluid/CFD,Dynamic Viscosity,mu_m,6.0,mPa s
+Fluid/CFD,Surface Tension,sigma_0,1.5,N/m
+Fluid/CFD,Marangoni Coefficient,dsigma/dT,-0.4,mN/(m K)
+Fluid/CFD,Liquid Volumetric Expansion,beta_T,1.0,10^-4 /K
+Fluid/CFD,Molar Mass,M_m,55.800000000000004,g/mol
+Mechanical,Young's Modulus,E,193.0,GPa
+Mechanical,Poisson's Ratio,nu,0.3,-
+Mechanical,Linear Thermal Expansion,alpha_CTE,17.0,10^-6 /K
+Mechanical,Yield Strength,sigma_y,300.0,MPa

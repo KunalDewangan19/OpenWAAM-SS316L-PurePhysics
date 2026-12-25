@@ -1,0 +1,4 @@
+Case,Target App,WFS (m/min),TS (mm/s),I (A),V (V),Mapped eta,Mapped ca (deg),Mapped sq (mm),Eff HI (J/mm),OpenWAAM Area (mm2),3D CFD BW (mm),CFD BW GCI Band (+-mm),BeadModel BW (mm),3D CFD BH (mm),CFD BH GCI Band (+-mm),BeadModel BH (mm),CFD Pen (mm),Dilution (%),Aspect W/H,T_max (K),Pool L (mm),Pool W (mm),CFD-BM Diff (%),Runtime (s)
+"U1 (Precision Thin-Wall, Low HI)",Thin-Wall Aerospace / Biomedical Rib,4.2,9.5,148.0,17.2,0.701,109.2,2.06,187.9,8.17,5.833,0.0,6.111,2.438,0.377,2.325,0.0,0.0,2.39,2367.3,9.5,6.0,4.54 / 4.82,179.8
+"U2 (Balanced Structural, Mid HI)",Pressure Vessel / Piping Wall,6.5,9.0,198.0,20.4,0.63,112.7,1.95,282.7,13.34,8.0,0.0,7.569,2.858,0.442,2.804,0.5,14.9,2.8,2436.4,11.5,8.0,5.69 / 1.94,192.8
+"U3 (Heavy Deposition, High HI)",Offshore Heavy Flange / Die,7.2,7.5,215.0,20.5,0.622,118.2,1.97,365.4,17.73,8.6,0.0,8.493,3.289,0.509,3.174,0.5,13.2,2.61,2497.2,12.5,8.0,1.26 / 3.64,286.8
